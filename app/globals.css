@@ -1,0 +1,22 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+/* ===== EDIT COLOURS HERE (space-separated RGB). Palette from the brand profile. ===== */
+:root{
+  --phthalo:18 53 36; --phthalo-bright:31 92 62; --brass:176 141 87; --amber:168 92 50; --terracotta:139 74 60; --moss:107 122 94;
+  --parchment:239 229 207; --ivory:245 238 221; --warm-ink:27 23 18; --marigold:255 191 0;
+  --bg:255 252 245; --surface:var(--parchment); --ink:var(--warm-ink); --muted:96 88 70; --line:27 23 18;
+  --primary:var(--phthalo); --on-primary:var(--ivory); --accent:var(--brass);
+  --success:var(--moss); --danger:var(--terracotta); --warn:var(--amber);   /* brand swaps for green/red/orange */
+}
+/* DARK MODE: delete this block, components/ThemeToggle.tsx and its use in Header to remove */
+.dark{--bg:18 53 36; --surface:31 92 62; --ink:var(--ivory); --muted:214 204 178; --line:245 238 221; --primary:var(--brass); --on-primary:var(--warm-ink); --accent:var(--marigold); --success:157 176 140; --danger:217 143 126; --warn:217 160 111}
+html{scroll-behavior:smooth}
+body{@apply bg-bg text-ink font-serif text-[19px] leading-relaxed antialiased}
+:focus-visible{outline:2px solid rgb(var(--accent));outline-offset:3px}
+.glass{background:rgb(var(--bg)/.72);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.btn{@apply inline-flex items-center justify-center min-h-[48px] rounded-full px-8 bg-primary text-on-primary transition hover:opacity-90 disabled:opacity-40 disabled:cursor-not-allowed tracking-wide}
+.btn-ghost{@apply inline-flex items-center justify-center min-h-[48px] rounded-full px-8 border border-ink/40 transition hover:bg-ink/5}
+.eyebrow{@apply text-[12px] uppercase tracking-[.3em] text-accent}
+.ph{background:linear-gradient(160deg,rgb(var(--phthalo-bright)),rgb(var(--phthalo)) 60%,rgb(var(--amber)));@apply grid place-items-center text-[11px] uppercase tracking-[.25em] text-white/50}
+.field{@apply w-full min-h-[48px] rounded-xl border border-line/20 bg-surface/50 px-4 py-3 outline-none focus:border-accent}
+.blob{@apply absolute rounded-full pointer-events-none -z-10;filter:blur(90px);opacity:.3}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
