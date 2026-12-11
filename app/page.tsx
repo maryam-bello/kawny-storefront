@@ -23,7 +23,7 @@ export default function Home() {
           />
         </div>
 
-        <div className="absolute inset-0 -z-10 bg-black/35" />
+        <div className="absolute inset-0 -z-10 bg-black/40" />
         <div className="blob left-[8%] top-[10%] h-72 w-72 bg-[rgb(var(--amber))]" />
         <div className="px-6">
           <p className="eyebrow !text-[rgb(var(--marigold))]">New · Sirius</p>

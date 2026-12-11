@@ -35,17 +35,17 @@ export const PRODUCT = {
   sections: [
     [
       "Benefits",
-      "Moisturises dry skin. The neroli-led aroma may support a sense of calm.",
+      "Long-lasting hydration without the heavy feel. This nourishing blend helps strengthen the skin's natural moisture barrier, improve softness and elasticity, and promote a smoother, more even-looking complexion. Rich in naturally occurring essential fatty acids helping maintain healthy-looking skin.\n The aromatic essential oil blend is designed to nourish the senses and provide a soothing experience.",
     ],
     [
       "How to use",
-      "Cleanse with lukewarm water and pat dry, leaving skin damp. Within 3 minutes of leaving the shower, pour a few drops onto skin; there is no need to warm it first. Massage in light circles, up the limbs and outward from the navel. Cup your hands over your nose and take three slow breaths.",
+      "Cleanse with lukewarm water and pat dry, leaving skin damp. Within 3 minutes of leaving the shower, pour a few drops onto skin. Massage in light circles, up the limbs and outward from the navel. Cup your hands over your nose and breathe in the essential oils.",
     ],
     [
       "Ingredients",
-      "Natural carrier oils and essential oils. Full ingredient list to be added. Not certified organic.",
+      "Sesamum Indicum (Sesame) Seed Oil, Rosa Canina (Rosehip) Seed Oil, Olive Squalane, Daucus Carota Sativa (Carrot) Seed Oil, Argania Spinosa Kernel (Argan) Oil, Vitamin E (Tocopherol)",
     ],
-    ["Aroma", "Neroli-led. Full notes to be added."],
+    ["Essential Oil Blend", "Santalum Album (Sandalwood) Oil, Citrus Aurantium Amara (Neroli) Flower Oil, Citrus Sinensis Peel (Sweet Orange) Oil"],
     [
       "Care and caution",
       "Store away from light and heat and seal fully after each use. Patch test before first use. Avoid eyes and broken skin. Stop use if irritation occurs. Keep out of reach of children.",

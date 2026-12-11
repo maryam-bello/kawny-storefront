@@ -5,6 +5,7 @@ import { useCart } from "./CartProvider";
 import { naira } from "@/lib/config";
 // import { PRODUCT } from "@/lib/content";
 import { StoreProduct } from "@/lib/content";
+import ImageCarousel from "./ImageCarousel";
 
 export default function ProductView({ p }: { p: StoreProduct }) {
   const [vi, setVi] = useState(0),
@@ -23,7 +24,8 @@ export default function ProductView({ p }: { p: StoreProduct }) {
     setImg(0);
   }, [p.handle]);
 
-  const selectedImage = images[img] ?? images[0];
+  
+  // const selectedImage = images[img] ?? images[0];
 
   if (!v) {
     return <p className="p-10">No product variants available.</p>;
@@ -64,29 +66,31 @@ export default function ProductView({ p }: { p: StoreProduct }) {
           <div className="order-2 flex min-w-0 gap-3 overflow-x-auto pb-1 md:order-1 md:flex-col md:overflow-visible">
             {images.map((image, i) => (
               <button
-                key={image.url}
-                type="button"
-                onClick={() => setImg(i)}
-                aria-label={`Image ${i + 1}`}
-                className={`rounded-2xl ${
-                  img === i ? "ring-1 ring-accent ring-inset" : ""
-                }`}
-              >
-                <Frame
-                  src={image.url}
-                  alt={image.altText || `${p.title} image ${i + 1}`}
-                  className="aspect-square w-16 shrink-0 sm:w-20"
-                />
-              </button>
+  key={image.url}
+  type="button"
+  onClick={() => setImg(i)}
+  aria-label={`Image ${i + 1}`}
+  className={`rounded-2xl ${
+    img === i ? "ring-1 ring-accent ring-inset" : ""
+  }`}
+>
+  <Frame
+    src={image.url}
+    alt={image.altText || `${p.title} image ${i + 1}`}
+    className="aspect-square w-16 shrink-0 sm:w-20"
+  />
+</button>
             ))}
           </div>
           {/* MAIN IMAGE */}
-          <Frame
-            src={selectedImage?.url}
-            alt={selectedImage?.altText || p.title}
-            label="Product image"
-            className="order-1 aspect-[4/5] md:order-2"
-          />
+         {/* MAIN IMAGE */}
+<div className="order-1 md:order-2">
+  <ImageCarousel
+    images={images}
+    title={p.title}
+    interval={4000}
+  />
+</div>
         </div>
         {/* PRODUCT INFORMATION */}
 
