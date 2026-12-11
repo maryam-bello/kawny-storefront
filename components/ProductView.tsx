@@ -24,7 +24,6 @@ export default function ProductView({ p }: { p: StoreProduct }) {
     setImg(0);
   }, [p.handle]);
 
-  
   // const selectedImage = images[img] ?? images[0];
 
   if (!v) {
@@ -66,31 +65,27 @@ export default function ProductView({ p }: { p: StoreProduct }) {
           <div className="order-2 flex min-w-0 gap-3 overflow-x-auto pb-1 md:order-1 md:flex-col md:overflow-visible">
             {images.map((image, i) => (
               <button
-  key={image.url}
-  type="button"
-  onClick={() => setImg(i)}
-  aria-label={`Image ${i + 1}`}
-  className={`rounded-2xl ${
-    img === i ? "ring-1 ring-accent ring-inset" : ""
-  }`}
->
-  <Frame
-    src={image.url}
-    alt={image.altText || `${p.title} image ${i + 1}`}
-    className="aspect-square w-16 shrink-0 sm:w-20"
-  />
-</button>
+                key={image.url}
+                type="button"
+                onClick={() => setImg(i)}
+                aria-label={`Image ${i + 1}`}
+                className={`rounded-2xl ${
+                  img === i ? "ring-1 ring-accent ring-inset" : ""
+                }`}
+              >
+                <Frame
+                  src={image.url}
+                  alt={image.altText || `${p.title} image ${i + 1}`}
+                  className="aspect-square w-16 shrink-0 sm:w-20"
+                />
+              </button>
             ))}
           </div>
           {/* MAIN IMAGE */}
-         {/* MAIN IMAGE */}
-<div className="order-1 md:order-2">
-  <ImageCarousel
-    images={images}
-    title={p.title}
-    interval={4000}
-  />
-</div>
+          {/* MAIN IMAGE */}
+          <div className="order-1 md:order-2">
+            <ImageCarousel images={images} title={p.title} interval={4000} />
+          </div>
         </div>
         {/* PRODUCT INFORMATION */}
 
@@ -198,20 +193,17 @@ export default function ProductView({ p }: { p: StoreProduct }) {
         </div>
       </div>
 
-
-
-{/* MOBILE STICKY CART */}
-<div className="glass fixed inset-x-0 bottom-0 z-40 flex items-center justify-between border-t border-line/10 px-5 pt-3 pb-16 lg:hidden">
-  <strong className="text-xl">{naira(v.price * q)}</strong>
-  <button
-    className="btn !min-h-[44px]"
-    disabled={cannotAdd}
-    onClick={buy}
-  >
-    Add to cart
-  </button>
-</div>
-
+      {/* MOBILE STICKY CART */}
+      <div className="glass fixed inset-x-0 bottom-0 z-40 flex items-center justify-between border-t border-line/10 px-5 pt-3 pb-16 lg:hidden">
+        <strong className="text-xl">{naira(v.price * q)}</strong>
+        <button
+          className="btn !min-h-[44px]"
+          disabled={cannotAdd}
+          onClick={buy}
+        >
+          Add to cart
+        </button>
+      </div>
 
       {/* 
       <div className="glass fixed inset-x-0 bottom-0 z-40 flex items-center justify-between gap-3 border-t border-line/10 px-4 py-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] lg:hidden">
