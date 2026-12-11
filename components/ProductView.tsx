@@ -198,18 +198,21 @@ export default function ProductView({ p }: { p: StoreProduct }) {
         </div>
       </div>
 
-      {/* MOBILE STICKY CART */}
-  
-<div className="glass fixed inset-x-0 bottom-12 z-40 flex items-center justify-between border-t border-line/10 px-5 py-3 lg:hidden">
-        <strong className="text-xl">{naira(v.price * q)}</strong>
-        <button
-          className="btn !min-h-[44px]"
-          disabled={cannotAdd}
-          onClick={buy}
-        >
-          Add to cart
-        </button>
-      </div>
+
+
+{/* MOBILE STICKY CART */}
+<div className="glass fixed inset-x-0 bottom-0 z-40 flex items-center justify-between border-t border-line/10 px-5 pt-3 pb-16 lg:hidden">
+  <strong className="text-xl">{naira(v.price * q)}</strong>
+  <button
+    className="btn !min-h-[44px]"
+    disabled={cannotAdd}
+    onClick={buy}
+  >
+    Add to cart
+  </button>
+</div>
+
+
       {/* 
       <div className="glass fixed inset-x-0 bottom-0 z-40 flex items-center justify-between gap-3 border-t border-line/10 px-4 py-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] lg:hidden">
   <strong className="shrink-0 text-lg sm:text-xl">
