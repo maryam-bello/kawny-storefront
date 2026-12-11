@@ -188,7 +188,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
         role="dialog"
         aria-label="Your cart"
         aria-hidden={!open}
-        className={`fixed right-0 top-0 bottom-0 z-[100] flex w-full max-w-md flex-col bg-bg shadow-2xl transition-transform duration-300 ${open ? "" : "translate-x-full"}`}
+        className={`fixed right-0 top-0 bottom-0 z-[100] flex w-full max-w-md flex-col bg-bg pb-16 shadow-2xl transition-transform duration-300 ${open ? "" : "translate-x-full"}`}
       >
         <header className="flex items-center justify-between bg-phthalo px-6 py-5 text-[rgb(var(--ivory))]">
           <h2 className="text-xl tracking-wide">Your cart ({count})</h2>
@@ -262,7 +262,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
             ))
           )}
         </div>
-        <footer className="space-y-3 border-t border-line/10 px-6 py-5">
+        <footer className="relative z-10 space-y-3 border-t border-line/10 bg-bg px-6 py-5">
           <div className="flex justify-between text-xl">
             <span>Subtotal</span>
             <span>{naira(subtotal)}</span>

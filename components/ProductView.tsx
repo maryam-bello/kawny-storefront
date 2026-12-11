@@ -59,7 +59,7 @@ export default function ProductView({ p }: { p: StoreProduct }) {
 
   return (
     <>
-      <div className="mx-auto grid w-full max-w-[1320px] min-w-0 gap-8 px-4 pt-6 pb-28 sm:px-6 sm:py-10 md:gap-12 md:px-8 lg:grid-cols-[1.15fr_1fr]">
+      <div className="mx-auto grid w-full max-w-[1320px] min-w-0 gap-8 px-4 pt-6 pb-40 sm:px-6 sm:py-10 md:gap-12 md:px-8 lg:grid-cols-[1.15fr_1fr]">
         {/* PRODUCT GALLERY */}
         <div className="grid min-w-0 gap-3 md:grid-cols-[88px_minmax(0,1fr)] md:gap-4">
           {/* THUMBNAILS */}
@@ -199,7 +199,8 @@ export default function ProductView({ p }: { p: StoreProduct }) {
       </div>
 
       {/* MOBILE STICKY CART */}
-      <div className="glass fixed inset-x-0 bottom-0 z-40 flex items-center justify-between border-t border-line/10 px-5 py-3 lg:hidden">
+  
+<div className="glass fixed inset-x-0 bottom-12 z-40 flex items-center justify-between border-t border-line/10 px-5 py-3 lg:hidden">
         <strong className="text-xl">{naira(v.price * q)}</strong>
         <button
           className="btn !min-h-[44px]"
